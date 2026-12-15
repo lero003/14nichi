@@ -1,0 +1,1978 @@
+{
+  "schemaVersion": 1,
+  "situations": [
+    {
+      "id": "earthquake",
+      "title": "地震が起きた",
+      "summary": "揺れの直後から安全確認、余震、在宅か避難かの判断まで。",
+      "systemImage": "waveform.path.ecg",
+      "sortOrder": 10
+    },
+    {
+      "id": "blackout",
+      "title": "停電した",
+      "summary": "照明・電源・火気・冷蔵食品など、電気が止まったときの行動。",
+      "systemImage": "bolt.slash",
+      "sortOrder": 20
+    },
+    {
+      "id": "water-outage",
+      "title": "水が出ない",
+      "summary": "飲料水の確保、生活用水、簡易トイレ、衛生の優先順位。",
+      "systemImage": "drop.triangle",
+      "sortOrder": 30
+    },
+    {
+      "id": "communication",
+      "title": "通信できない",
+      "summary": "回線が不安定なときの連絡手段、電池節約、情報確認。",
+      "systemImage": "antenna.radiowaves.left.and.right.slash",
+      "sortOrder": 40
+    },
+    {
+      "id": "flood",
+      "title": "大雨・洪水・土砂",
+      "summary": "浸水や土砂災害のおそれがあるときの早めの行動と避難判断。",
+      "systemImage": "cloud.heavyrain",
+      "sortOrder": 50
+    },
+    {
+      "id": "heat",
+      "title": "猛暑・熱中症",
+      "summary": "停電時も含め、暑さから身を守るための確認事項。",
+      "systemImage": "sun.max.trianglebadge.exclamationmark",
+      "sortOrder": 60
+    },
+    {
+      "id": "cold",
+      "title": "大雪・寒波",
+      "summary": "低体温を避け、在宅で暖を取るときの注意。",
+      "systemImage": "snowflake",
+      "sortOrder": 70
+    },
+    {
+      "id": "gas-outage",
+      "title": "ガスが止まった",
+      "summary": "ガス漏れの疑い、元栓、代替調理の注意。",
+      "systemImage": "flame",
+      "sortOrder": 80
+    },
+    {
+      "id": "shelter",
+      "title": "自宅に留まる",
+      "summary": "在宅避難で数日を過ごすときの生活継続の要点。",
+      "systemImage": "house",
+      "sortOrder": 90
+    },
+    {
+      "id": "evacuation",
+      "title": "避難を考える",
+      "summary": "避難の判断材料、持ち出し、移動時の安全。",
+      "systemImage": "figure.walk",
+      "sortOrder": 100,
+      "shortcutArticleID": "evacuation-decision"
+    },
+    {
+      "id": "misinfo",
+      "title": "情報が錯綜している",
+      "summary": "デマや古い情報に惑わされず、一次情報を確認する。",
+      "systemImage": "exclamationmark.bubble",
+      "sortOrder": 110
+    },
+    {
+      "id": "first-aid",
+      "title": "ケガ・体調不良",
+      "summary": "専門診断の代替ではない、最初に取るべき確認と通報判断。",
+      "systemImage": "cross.case",
+      "sortOrder": 120
+    },
+    {
+      "id": "preparedness",
+      "title": "事前に備えたい",
+      "summary": "平時の備蓄、緊急カード、公式情報の整理。",
+      "systemImage": "checklist",
+      "sortOrder": 130
+    }
+  ],
+  "articles": [
+    {
+      "id": "earthquake-first-actions",
+      "title": "地震：最初の数分ですること",
+      "summary": "揺れの最中と直後に、身の安全を守るための確認リスト。",
+      "path": "emergency/earthquake-first-actions.md",
+      "category": "safety",
+      "priority": "critical",
+      "situations": [
+        "earthquake"
+      ],
+      "periods": [
+        "immediate"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-20",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-tsunami-guidance",
+          "title": "津波警報・注意報と避難のポイント",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "強い揺れや弱くても長い揺れを感じた場合の即時避難と、解除まで避難を続ける要点を自前の言葉で案内。",
+          "excerpt": null
+        },
+        {
+          "id": "fdma-portal",
+          "title": "消防庁",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "消防・救急・防火に関する公的情報への参照。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "earthquake-aftershocks-home",
+      "title": "地震：余震と在宅の安全確認",
+      "summary": "揺れが収まったあとに家の中で確認することと、余震への備え。",
+      "path": "emergency/earthquake-aftershocks-home.md",
+      "category": "safety",
+      "priority": "high",
+      "situations": [
+        "earthquake",
+        "shelter"
+      ],
+      "periods": [
+        "day1",
+        "day3"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        },
+        {
+          "id": "fdma-portal",
+          "title": "消防庁",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "消防・救急・防火に関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-portal",
+          "title": "気象庁",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "警報・注意報・地震・津波などの公式発表への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "meti-gas-smell",
+          "title": "ガス臭いと感じた時には",
+          "publisher": "経済産業省",
+          "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/citygas/anzen_torikumi/file_jisyuhoan/business/study/fireaccident/gas_smell.html",
+          "accessedAt": "2026-08-14",
+          "usage": "paraphrase",
+          "rightsNote": "火気・電気スイッチを避け、窓を開け、栓を閉めて事業者へ連絡する要点を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "osaka-furniture-safety",
+          "title": "その他の地震対策について",
+          "publisher": "大阪府",
+          "url": "https://www.pref.osaka.lg.jp/o130040/kenshi_kikaku/kikaku_bousai/interior.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "安全空間の確保と家具の固定・配置の注意を参照し、自前の文章で要約。原文・図表は転載しない。"
+        }
+      ]
+    },
+    {
+      "id": "blackout-first-actions",
+      "title": "停電：最初に確認すること",
+      "summary": "電気が止まった直後の安全確認、照明、火気、連絡の優先順位。",
+      "path": "emergency/blackout-first-actions.md",
+      "category": "electricity",
+      "priority": "critical",
+      "situations": [
+        "blackout"
+      ],
+      "periods": [
+        "immediate"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "meti-enecho",
+          "title": "資源エネルギー庁",
+          "publisher": "経済産業省 資源エネルギー庁",
+          "url": "https://www.enecho.meti.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "電力・エネルギーに関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "fdma-portal",
+          "title": "消防庁",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "消防・救急・防火に関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "fdma-fire-appliance-safety",
+          "title": "火気器具等の取扱いについて",
+          "publisher": "総務省消防庁 消防大学校 消防研究センター",
+          "url": "https://nrifd.fdma.go.jp/news/caution/heat_generator/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "燃焼器具使用時の換気と一酸化炭素中毒防止の要点を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "caa-blackout-product-safety",
+          "title": "停電時の発電機によるCO中毒や、復旧後の通電火災に注意！",
+          "publisher": "消費者庁",
+          "url": "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_070/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "発電機の屋内使用禁止と屋外設置時の注意を参照し、自前の文章で要約。原文・図表は転載しない。"
+        }
+      ]
+    },
+    {
+      "id": "blackout-phone-battery",
+      "title": "停電：スマホの電池を延ばす",
+      "summary": "通信と電源が限られるときの端末利用の優先順位。",
+      "path": "emergency/blackout-phone-battery.md",
+      "category": "electricity",
+      "priority": "high",
+      "situations": [
+        "blackout",
+        "communication"
+      ],
+      "periods": [
+        "immediate",
+        "day1"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "soumu-portal",
+          "title": "総務省",
+          "publisher": "総務省",
+          "url": "https://www.soumu.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "通信・情報に関する公的案内への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "mlit-emergency-alert-cautions",
+          "title": "洪水の緊急速報メール配信対象を拡大します（受信時の注意事項）",
+          "publisher": "国土交通省",
+          "url": "https://www.mlit.go.jp/report/press/mizukokudo03_hh_001176.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "機内モード時には緊急速報メールを受信できない注意事項を参照し、自前の文章で要約。原文は転載しない。"
+        }
+      ]
+    },
+    {
+      "id": "blackout-food-fridge",
+      "title": "停電：冷蔵・冷凍食品の扱い",
+      "summary": "冷蔵庫が止まったときの確認の考え方（断定的な保存時間は示さない）。",
+      "path": "emergency/blackout-food-fridge.md",
+      "category": "food",
+      "priority": "high",
+      "situations": [
+        "blackout",
+        "shelter"
+      ],
+      "periods": [
+        "day1",
+        "day3"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "maff-foodstock",
+          "title": "農林水産省 災害時に備えた食品ストックガイド",
+          "publisher": "農林水産省",
+          "url": "https://www.maff.go.jp/j/zyukyu/foodstock/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "食品備蓄の考え方を自前で要約。レシピや長い原文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "mhlw-disaster-food-safety",
+          "title": "災害時の食中毒予防のために",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212536_00004.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "災害時の食品保管、手洗い、加熱と早めの喫食に関する要点を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "mhlw-histamine-food-safety",
+          "title": "ヒスタミンによる食中毒について",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000130677.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "加熱だけでは防げない食中毒があるため、傷んだ食品を加熱で安全と断定しない根拠として参照。",
+          "excerpt": null
+        },
+        {
+          "id": "maff-disaster-food-safety",
+          "title": "停電や断水、大雨による浸水に遭われた地域の皆様へ～食中毒に注意しましょう～",
+          "publisher": "農林水産省",
+          "url": "https://www.maff.go.jp/j/fs/foodpois_flooding.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "停電時の食品の温度管理と廃棄、再凍結の回避、断水・浸水後の飲用可確認を自前の表現で要約。原文や図表は転載しない。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "water-outage-first-actions",
+      "title": "断水：最初にすること",
+      "summary": "水が止まった直後の飲料確保と、生活用水の分け方。",
+      "path": "emergency/water-outage-first-actions.md",
+      "category": "water",
+      "priority": "critical",
+      "situations": [
+        "water-outage"
+      ],
+      "periods": [
+        "immediate"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "env-water-supply",
+          "title": "水道対策",
+          "publisher": "環境省",
+          "url": "https://www.env.go.jp/water/water_supply/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "現行の水道水質・衛生に関する公式情報への参照リンクのみ。本文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "mhlw-water-intake-restriction",
+          "title": "水質異常時における摂取制限を伴う給水継続の考え方について",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc3885&dataType=1&pageNo=1",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "水質異常時は水道事業者が飲用を避ける旨と解除を周知する考え方を、自前の表現で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-toilet-stockpile",
+          "title": "トイレ備蓄忘れていませんか？",
+          "publisher": "内閣府（記事: 経済産業省）",
+          "url": "https://www.bousai.go.jp/kohou/kouhoubousai/r06/111/news_08.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "携帯トイレの必要性と、1人1日5回・週35回という一般的な備蓄目安を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "maff-disaster-food-safety",
+          "title": "停電や断水、大雨による浸水に遭われた地域の皆様へ～食中毒に注意しましょう～",
+          "publisher": "農林水産省",
+          "url": "https://www.maff.go.jp/j/fs/foodpois_flooding.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "停電時の食品の温度管理と廃棄、再凍結の回避、断水・浸水後の飲用可確認を自前の表現で要約。原文や図表は転載しない。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "water-outage-toilet-hygiene",
+      "title": "断水時のトイレと衛生",
+      "summary": "水が使えないときの排泄と手指衛生の基本。",
+      "path": "emergency/water-outage-toilet-hygiene.md",
+      "category": "hygiene",
+      "priority": "critical",
+      "situations": [
+        "water-outage",
+        "shelter"
+      ],
+      "periods": [
+        "immediate",
+        "day1",
+        "day3"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-22",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "cao-toilet-stockpile",
+          "title": "トイレ備蓄忘れていませんか？",
+          "publisher": "内閣府（記事: 経済産業省）",
+          "url": "https://www.bousai.go.jp/kohou/kouhoubousai/r06/111/news_08.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "携帯トイレの必要性と、1人1日5回・週35回という一般的な備蓄目安を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "kantei-sonae",
+          "title": "防災の手引き～いのちとくらしをまもるために～",
+          "publisher": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/headline/bousai/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "事前防災、警戒レベル、避難、災害別情報をまとめた現行の首相官邸公式手引きへの参照。",
+          "excerpt": null
+        },
+        {
+          "id": "mhlw-disaster-handwashing",
+          "title": "避難所等のトイレの消毒方法、手洗いなどについて",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/bunya/kenkou/hoken-sidou/disaster_1.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "断水・避難時の手洗いと速乾性アルコール手指消毒薬の使い分けを自前の表現で要約。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "water-priority-uses",
+      "title": "水の使い方の優先順位",
+      "summary": "限られた水を、飲む・食べる・清潔の順で使う考え方。",
+      "path": "emergency/water-priority-uses.md",
+      "category": "water",
+      "priority": "high",
+      "situations": [
+        "water-outage",
+        "shelter"
+      ],
+      "periods": [
+        "day1",
+        "day3",
+        "day7"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "env-water-supply",
+          "title": "水道対策",
+          "publisher": "環境省",
+          "url": "https://www.env.go.jp/water/water_supply/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "現行の水道水質・衛生に関する公式情報への参照リンクのみ。本文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "communication-first-actions",
+      "title": "通信しづらいときの最初の行動",
+      "summary": "つながりにくいときに試す順序と、電池を守る連絡。",
+      "path": "emergency/communication-first-actions.md",
+      "category": "communication",
+      "priority": "critical",
+      "situations": [
+        "communication"
+      ],
+      "periods": [
+        "immediate",
+        "day1"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-20",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "soumu-portal",
+          "title": "総務省",
+          "publisher": "総務省",
+          "url": "https://www.soumu.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "通信・情報に関する公的案内への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "soumu-disaster-message",
+          "title": "災害用伝言サービス（総務省案内）",
+          "publisher": "総務省",
+          "url": "https://www.soumu.go.jp/menu_seisaku/ictseisaku/net_anzen/hijyo/dengon.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "災害用伝言ダイヤル等の存在と使いどころを自前で要約。操作手順の長い転載はしない。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "communication-family-plan",
+      "title": "家族の連絡と集合の決め方",
+      "summary": "平時に決めておくと混乱時に効く、短い家族ルール。",
+      "path": "emergency/communication-family-plan.md",
+      "category": "communication",
+      "priority": "high",
+      "situations": [
+        "communication",
+        "preparedness",
+        "evacuation"
+      ],
+      "periods": [
+        "day1",
+        "day7"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-22",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "cao-check",
+          "title": "自然災害への備えは万全ですか？チェックしてみよう！",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/kyoiku/hokenkyousai/check.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "備蓄・持ち出しの公的な考え方を自前の表現で要約。原文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "soumu-disaster-message",
+          "title": "災害用伝言サービス（総務省案内）",
+          "publisher": "総務省",
+          "url": "https://www.soumu.go.jp/menu_seisaku/ictseisaku/net_anzen/hijyo/dengon.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "災害用伝言ダイヤル等の存在と使いどころを自前で要約。操作手順の長い転載はしない。",
+          "excerpt": null
+        },
+        {
+          "id": "kantei-sonae",
+          "title": "防災の手引き～いのちとくらしをまもるために～",
+          "publisher": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/headline/bousai/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "事前防災、警戒レベル、避難、災害別情報をまとめた現行の首相官邸公式手引きへの参照。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "flood-first-actions",
+      "title": "大雨・洪水：早めの行動",
+      "summary": "浸水の前に取る確認と、危険な場所から離れる判断材料。",
+      "path": "emergency/flood-first-actions.md",
+      "category": "weather",
+      "priority": "critical",
+      "situations": [
+        "flood"
+      ],
+      "periods": [
+        "immediate"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-08-14",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "jma-portal",
+          "title": "気象庁",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "警報・注意報・地震・津波などの公式発表への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-weather-info-2026",
+          "title": "新たな防災気象情報について（令和8年～）",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/jma/kishou/know/bosai/keiho-update2026/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "警戒レベル付きの防災気象情報と、避難指示がなくてもキキクル等で自ら判断する要点を自前の言葉で案内。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-kikikuru",
+          "title": "キキクル",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/jma/kishou/know/bosai/riskmap.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "土砂・浸水・洪水の危険度分布（キキクル）への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "mlit-bousai",
+          "title": "国土交通省 防災情報",
+          "publisher": "国土交通省",
+          "url": "https://www.mlit.go.jp/river/bousai/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "水害・土砂に関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "gsi-hazard",
+          "title": "ハザードマップポータルサイト",
+          "publisher": "国土地理院",
+          "url": "https://disaportal.gsi.go.jp/",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "浸水・土砂などのハザードマップ確認用リンク。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-evacuation-2026",
+          "title": "避難情報に関するガイドライン（令和8年3月改定）",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "警戒レベル3・4・5の意味と、令和8年5月以降の警戒レベル相当情報の使い方を自前で要約。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "flood-evacuation-timing",
+      "title": "避難情報と動き出すタイミング",
+      "summary": "明るいうち・安全なうちに動くための確認リスト。",
+      "path": "emergency/flood-evacuation-timing.md",
+      "category": "evacuation",
+      "priority": "high",
+      "situations": [
+        "flood",
+        "evacuation"
+      ],
+      "periods": [
+        "immediate",
+        "day1"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "jma-portal",
+          "title": "気象庁",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "警報・注意報・地震・津波などの公式発表への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-weather-info-2026",
+          "title": "新たな防災気象情報について（令和8年～）",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/jma/kishou/know/bosai/keiho-update2026/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "警戒レベル付きの防災気象情報と、避難指示がなくてもキキクル等で自ら判断する要点を自前の言葉で案内。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-kikikuru",
+          "title": "キキクル",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/jma/kishou/know/bosai/riskmap.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "土砂・浸水・洪水の危険度分布（キキクル）への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "mlit-bousai",
+          "title": "国土交通省 防災情報",
+          "publisher": "国土交通省",
+          "url": "https://www.mlit.go.jp/river/bousai/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "水害・土砂に関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-evacuation-2026",
+          "title": "避難情報に関するガイドライン（令和8年3月改定）",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "警戒レベル3・4・5の意味と、令和8年5月以降の警戒レベル相当情報の使い方を自前で要約。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "heat-first-actions",
+      "title": "猛暑・熱中症：身を守る",
+      "summary": "暑い環境での休息・水分・冷却の基本（診断はしない）。",
+      "path": "emergency/heat-first-actions.md",
+      "category": "weather",
+      "priority": "critical",
+      "situations": [
+        "heat",
+        "blackout"
+      ],
+      "periods": [
+        "immediate",
+        "day1"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-20",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "cao-heatstroke",
+          "title": "熱中症予防情報（関係府省庁の取組）",
+          "publisher": "環境省・関係府省庁",
+          "url": "https://www.wbgt.env.go.jp/",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "暑さ指数・熱中症予防の公式情報への参照。診断は行わない。",
+          "excerpt": null
+        },
+        {
+          "id": "fdma-portal",
+          "title": "消防庁",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "消防・救急・防火に関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "jrc-portal",
+          "title": "日本赤十字社",
+          "publisher": "日本赤十字社",
+          "url": "https://www.jrc.or.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "応急手当・災害救護の公的案内への参照。専門講習の代替ではない。",
+          "excerpt": null
+        },
+        {
+          "id": "mhlw-heat-first-aid",
+          "title": "熱中症が疑われる人を見かけたら",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/nettyuu/nettyuu_taisaku/happen.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "涼しい場所への移動、冷却、水分補給と救急要請判断を自前で要約。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "cold-first-actions",
+      "title": "寒波：低体温を防ぐ",
+      "summary": "暖房が弱いときの保温と安全な暖の取り方。",
+      "path": "emergency/cold-first-actions.md",
+      "category": "weather",
+      "priority": "critical",
+      "situations": [
+        "cold",
+        "blackout"
+      ],
+      "periods": [
+        "immediate",
+        "day1"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "fdma-portal",
+          "title": "消防庁",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "消防・救急・防火に関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "fdma-hypothermia",
+          "title": "応急手当WEB講習 低体温症",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/relocation/kyukyukikaku/oukyu/05kobetsu/05/05_05_11.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "濡れ・風・冷たい地面を避け、それ以上の体温低下を防ぐ保温の要点を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "jrc-portal",
+          "title": "日本赤十字社",
+          "publisher": "日本赤十字社",
+          "url": "https://www.jrc.or.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "応急手当・災害救護の公的案内への参照。専門講習の代替ではない。",
+          "excerpt": null
+        },
+        {
+          "id": "jrc-rest-warmth",
+          "title": "傷病者の安静",
+          "publisher": "日本赤十字社",
+          "url": "https://www.jrc.or.jp/study/safety/rest/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "濡れた衣服の着替え、毛布による保温、大きく揺らさない注意を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "fdma-fire-appliance-safety",
+          "title": "火気器具等の取扱いについて",
+          "publisher": "総務省消防庁 消防大学校 消防研究センター",
+          "url": "https://nrifd.fdma.go.jp/news/caution/heat_generator/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "燃焼器具使用時の換気と一酸化炭素中毒防止の要点を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "mhlw-shelter-hypothermia",
+          "title": "避難所生活を過ごされる方々の健康管理に関するガイドライン",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/content/10900000/000807262.pdf",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "低体温症の兆候と避難生活での予防に関する要点を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "jrc-gas-poisoning",
+          "title": "中毒（ガス中毒）",
+          "publisher": "日本赤十字社",
+          "url": "https://www.jrc.or.jp/study/safety/poison/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "有毒ガスを避ける安全確保と、症状が治まっても119番通報・受診を優先する注意を自前で要約。原文や図表は転載しない。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "gas-outage-first-actions",
+      "title": "ガスが止まった・臭いがするとき",
+      "summary": "ガス漏れが疑われるときの火気禁止と換気、通報の優先。",
+      "path": "emergency/gas-outage-first-actions.md",
+      "category": "gas",
+      "priority": "critical",
+      "situations": [
+        "gas-outage",
+        "earthquake"
+      ],
+      "periods": [
+        "immediate"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-22",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "fdma-portal",
+          "title": "消防庁",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "消防・救急・防火に関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "meti-enecho",
+          "title": "資源エネルギー庁",
+          "publisher": "経済産業省 資源エネルギー庁",
+          "url": "https://www.enecho.meti.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "電力・エネルギーに関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        },
+        {
+          "id": "meti-gas-smell",
+          "title": "ガス臭いと感じた時には",
+          "publisher": "経済産業省",
+          "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/citygas/anzen_torikumi/file_jisyuhoan/business/study/fireaccident/gas_smell.html",
+          "accessedAt": "2026-07-22",
+          "usage": "paraphrase",
+          "rightsNote": "火気・電気スイッチを避け、窓を開け、栓を閉めて事業者へ連絡する要点を自前で要約。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "shelter-in-place-basics",
+      "title": "在宅避難で数日を過ごす",
+      "summary": "自宅に留まる判断をしたあとの生活リズムと資源管理。",
+      "path": "emergency/shelter-in-place-basics.md",
+      "category": "evacuation",
+      "priority": "high",
+      "situations": [
+        "shelter",
+        "preparedness"
+      ],
+      "periods": [
+        "day1",
+        "day3",
+        "day7"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-22",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-check",
+          "title": "自然災害への備えは万全ですか？チェックしてみよう！",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/kyoiku/hokenkyousai/check.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "備蓄・持ち出しの公的な考え方を自前の表現で要約。原文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "maff-foodstock",
+          "title": "農林水産省 災害時に備えた食品ストックガイド",
+          "publisher": "農林水産省",
+          "url": "https://www.maff.go.jp/j/zyukyu/foodstock/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "食品備蓄の考え方を自前で要約。レシピや長い原文は転載しない。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "evacuation-go-bag",
+      "title": "持ち出し袋の整え方",
+      "summary": "すぐ持てる最小セットと、あると安心なもの。",
+      "path": "emergency/evacuation-go-bag.md",
+      "category": "evacuation",
+      "priority": "critical",
+      "situations": [
+        "evacuation",
+        "preparedness"
+      ],
+      "periods": [
+        "immediate",
+        "day1"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-22",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "kantei-sonae",
+          "title": "防災の手引き～いのちとくらしをまもるために～",
+          "publisher": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/headline/bousai/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "事前防災、警戒レベル、避難、災害別情報をまとめた現行の首相官邸公式手引きへの参照。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-check",
+          "title": "自然災害への備えは万全ですか？チェックしてみよう！",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/kyoiku/hokenkyousai/check.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "備蓄・持ち出しの公的な考え方を自前の表現で要約。原文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "evacuation-decision",
+      "title": "避難する・留まるの判断",
+      "summary": "アプリは判断を代行しない。考えるための確認項目。",
+      "path": "emergency/evacuation-decision.md",
+      "category": "evacuation",
+      "priority": "high",
+      "situations": [
+        "evacuation",
+        "shelter",
+        "flood",
+        "earthquake"
+      ],
+      "periods": [
+        "immediate",
+        "day1"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-portal",
+          "title": "気象庁",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "警報・注意報・地震・津波などの公式発表への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-weather-info-2026",
+          "title": "新たな防災気象情報について（令和8年～）",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/jma/kishou/know/bosai/keiho-update2026/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "警戒レベル付きの防災気象情報と、避難指示がなくてもキキクル等で自ら判断する要点を自前の言葉で案内。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-kikikuru",
+          "title": "キキクル",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/jma/kishou/know/bosai/riskmap.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "土砂・浸水・洪水の危険度分布（キキクル）への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "gsi-hazard",
+          "title": "ハザードマップポータルサイト",
+          "publisher": "国土地理院",
+          "url": "https://disaportal.gsi.go.jp/",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "浸水・土砂などのハザードマップ確認用リンク。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-evacuation-2026",
+          "title": "避難情報に関するガイドライン（令和8年3月改定）",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "警戒レベル3・4・5の意味と、令和8年5月以降の警戒レベル相当情報の使い方を自前で要約。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "misinfo-check-steps",
+      "title": "情報が錯綜しているときの確認手順",
+      "summary": "不安な投稿に触れたときに踏む、短い確認ステップ。",
+      "path": "emergency/misinfo-check-steps.md",
+      "category": "information",
+      "priority": "high",
+      "situations": [
+        "misinfo",
+        "communication"
+      ],
+      "periods": [
+        "immediate",
+        "day1",
+        "day3"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-portal",
+          "title": "気象庁",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "警報・注意報・地震・津波などの公式発表への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "soumu-portal",
+          "title": "総務省",
+          "publisher": "総務省",
+          "url": "https://www.soumu.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "通信・情報に関する公的案内への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "soumu-disaster-misinformation",
+          "title": "災害時におけるインターネット上の偽・誤情報について",
+          "publisher": "総務省（内閣府 広報誌ぼうさい掲載）",
+          "url": "https://www.bousai.go.jp/kohou/kouhoubousai/r05/109/news_03.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "発信元・日時・一次情報の確認と未確認情報の拡散抑制を参照し、自前の文章で要約。原文・画像は転載しない。"
+        }
+      ]
+    },
+    {
+      "id": "first-aid-call-119",
+      "title": "救急を呼ぶ判断の目安",
+      "summary": "専門診断の代替ではない。ためらわず通報を検討する状況の整理。",
+      "path": "emergency/first-aid-call-119.md",
+      "category": "firstAid",
+      "priority": "critical",
+      "situations": [
+        "first-aid"
+      ],
+      "periods": [
+        "immediate"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-20",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "fdma-first-aid-web-course",
+          "title": "一般市民向け 応急手当WEB講習",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/relocation/kyukyukikaku/oukyu/pages/shinpai/shinpai_04.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "119番通報、AEDの手配、呼吸判断に迷う場合の胸骨圧迫という一般市民向け救命手順を自前の言葉で案内。",
+          "excerpt": null
+        },
+        {
+          "id": "jrc-portal",
+          "title": "日本赤十字社",
+          "publisher": "日本赤十字社",
+          "url": "https://www.jrc.or.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "応急手当・災害救護の公的案内への参照。専門講習の代替ではない。",
+          "excerpt": null
+        },
+        {
+          "id": "fdma-7119",
+          "title": "救急安心センター事業（#7119）ってナニ？",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate007.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "緊急性に迷う場合の救急相談窓口について、利用地域の確認を含めて自前で要約。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "first-aid-bleeding-basics",
+      "title": "出血があるときの基本",
+      "summary": "安全確保と圧迫止血の考え方。重度は救急要請を優先。",
+      "path": "emergency/first-aid-bleeding-basics.md",
+      "category": "firstAid",
+      "priority": "high",
+      "situations": [
+        "first-aid"
+      ],
+      "periods": [
+        "immediate"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-08-14",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "jrc-portal",
+          "title": "日本赤十字社",
+          "publisher": "日本赤十字社",
+          "url": "https://www.jrc.or.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "応急手当・災害救護の公的案内への参照。専門講習の代替ではない。",
+          "excerpt": null
+        },
+        {
+          "id": "fdma-portal",
+          "title": "消防庁",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "消防・救急・防火に関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "jrc-direct-pressure",
+          "title": "多量の出血",
+          "publisher": "日本赤十字社",
+          "url": "https://www.jrc.or.jp/study/safety/bleed/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "直接圧迫止血と止血帯に関する基礎的な注意を自前で要約。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "first-aid-medications-shortage",
+      "title": "常用薬が足りないとき",
+      "summary": "自己判断での飲み方変更はせず、相談先を探すための確認。",
+      "path": "emergency/first-aid-medications-shortage.md",
+      "category": "firstAid",
+      "priority": "high",
+      "situations": [
+        "first-aid",
+        "preparedness",
+        "shelter"
+      ],
+      "periods": [
+        "day1",
+        "day3",
+        "day7"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-22",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "kantei-sonae",
+          "title": "防災の手引き～いのちとくらしをまもるために～",
+          "publisher": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/headline/bousai/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "事前防災、警戒レベル、避難、災害別情報をまとめた現行の首相官邸公式手引きへの参照。",
+          "excerpt": null
+        },
+        {
+          "id": "jrc-portal",
+          "title": "日本赤十字社",
+          "publisher": "日本赤十字社",
+          "url": "https://www.jrc.or.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "応急手当・災害救護の公的案内への参照。専門講習の代替ではない。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        },
+        {
+          "id": "mhlw-disaster-medicine",
+          "title": "薬局・薬剤師の災害対応",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/saigai.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "災害時の薬局・薬剤師による支援情報への参照。服薬変更を自己判断しない案内の根拠として利用。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "preparedness-stockpile-basics",
+      "title": "家庭備蓄の始め方",
+      "summary": "最低限から1週間・2週間へ広げる、現実的な備え方。",
+      "path": "emergency/preparedness-stockpile-basics.md",
+      "category": "preparedness",
+      "priority": "high",
+      "situations": [
+        "preparedness"
+      ],
+      "periods": [
+        "day7",
+        "day14"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-22",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-check",
+          "title": "自然災害への備えは万全ですか？チェックしてみよう！",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/kyoiku/hokenkyousai/check.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "備蓄・持ち出しの公的な考え方を自前の表現で要約。原文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "maff-foodstock",
+          "title": "農林水産省 災害時に備えた食品ストックガイド",
+          "publisher": "農林水産省",
+          "url": "https://www.maff.go.jp/j/zyukyu/foodstock/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "食品備蓄の考え方を自前で要約。レシピや長い原文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "kantei-sonae",
+          "title": "防災の手引き～いのちとくらしをまもるために～",
+          "publisher": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/headline/bousai/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "事前防災、警戒レベル、避難、災害別情報をまとめた現行の首相官邸公式手引きへの参照。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "preparedness-emergency-card",
+      "title": "緊急カードに書いておくこと",
+      "summary": "脅威モデルで定めた最小項目の書き方と、書いてはいけないもの。",
+      "path": "emergency/preparedness-emergency-card.md",
+      "category": "personal",
+      "priority": "high",
+      "situations": [
+        "preparedness"
+      ],
+      "periods": [
+        "day7",
+        "day14"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-22",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "cao-check",
+          "title": "自然災害への備えは万全ですか？チェックしてみよう！",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/kyoiku/hokenkyousai/check.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "備蓄・持ち出しの公的な考え方を自前の表現で要約。原文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "kantei-sonae",
+          "title": "防災の手引き～いのちとくらしをまもるために～",
+          "publisher": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/headline/bousai/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "事前防災、警戒レベル、避難、災害別情報をまとめた現行の首相官邸公式手引きへの参照。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "preparedness-official-info",
+      "title": "平時に確認しておく公式情報",
+      "summary": "ハザードマップ、避難場所、インフラの問い合わせ先を先に押さえる。",
+      "path": "emergency/preparedness-official-info.md",
+      "category": "information",
+      "priority": "normal",
+      "situations": [
+        "preparedness",
+        "misinfo"
+      ],
+      "periods": [
+        "day7",
+        "day14"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-22",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "gsi-hazard",
+          "title": "ハザードマップポータルサイト",
+          "publisher": "国土地理院",
+          "url": "https://disaportal.gsi.go.jp/",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "浸水・土砂などのハザードマップ確認用リンク。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-portal",
+          "title": "気象庁",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "警報・注意報・地震・津波などの公式発表への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "kokuminhogo",
+          "title": "国民保護ポータルサイト",
+          "publisher": "内閣官房",
+          "url": "https://www.kokuminhogo.go.jp/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "国民保護に関する公的案内への参照。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "food-no-cook-priority",
+      "title": "火が使えないときの食事の順番",
+      "summary": "調理条件から考える、食べる順番と注意。",
+      "path": "emergency/food-no-cook-priority.md",
+      "category": "food",
+      "priority": "high",
+      "situations": [
+        "shelter",
+        "blackout",
+        "gas-outage"
+      ],
+      "periods": [
+        "day1",
+        "day3",
+        "day7"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "maff-foodstock",
+          "title": "農林水産省 災害時に備えた食品ストックガイド",
+          "publisher": "農林水産省",
+          "url": "https://www.maff.go.jp/j/zyukyu/foodstock/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "食品備蓄の考え方を自前で要約。レシピや長い原文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "mhlw-disaster-food-safety",
+          "title": "災害時の食中毒予防のために",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212536_00004.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "災害時の食品保管、手洗い、加熱と早めの喫食に関する要点を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "maff-disaster-food-safety",
+          "title": "停電や断水、大雨による浸水に遭われた地域の皆様へ～食中毒に注意しましょう～",
+          "publisher": "農林水産省",
+          "url": "https://www.maff.go.jp/j/fs/foodpois_flooding.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "停電時の食品の温度管理と廃棄、再凍結の回避、断水・浸水後の飲用可確認を自前の表現で要約。原文や図表は転載しない。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "hygiene-without-bathing",
+      "title": "入浴できないときの清潔",
+      "summary": "水が少ないときの身体と口腔の清潔のとり方。",
+      "path": "emergency/hygiene-without-bathing.md",
+      "category": "hygiene",
+      "priority": "normal",
+      "situations": [
+        "water-outage",
+        "shelter"
+      ],
+      "periods": [
+        "day3",
+        "day7",
+        "day14"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "kantei-sonae",
+          "title": "防災の手引き～いのちとくらしをまもるために～",
+          "publisher": "首相官邸",
+          "url": "https://www.kantei.go.jp/jp/headline/bousai/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "linkOnly",
+          "rightsNote": "事前防災、警戒レベル、避難、災害別情報をまとめた現行の首相官邸公式手引きへの参照。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-toilet-stockpile",
+          "title": "トイレ備蓄忘れていませんか？",
+          "publisher": "内閣府（記事: 経済産業省）",
+          "url": "https://www.bousai.go.jp/kohou/kouhoubousai/r06/111/news_08.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "携帯トイレの必要性と、1人1日5回・週35回という一般的な備蓄目安を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "mhlw-shelter-health",
+          "title": "避難所生活で健康に過ごすため、以下の点にご注意ください",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212521_00003.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "避難生活で手指を清潔に保ち、歯磨き等の口腔ケアを続ける要点を自前で要約。原文や図表は転載しない。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "earthquake-tsunami-coast",
+      "title": "沿岸部：津波が心配なとき",
+      "summary": "揺れのあと、海岸や川から離れる判断の材料。",
+      "path": "emergency/earthquake-tsunami-coast.md",
+      "category": "safety",
+      "priority": "critical",
+      "situations": [
+        "earthquake",
+        "evacuation"
+      ],
+      "periods": [
+        "immediate"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-20",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "jma-tsunami-guidance",
+          "title": "津波警報・注意報と避難のポイント",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "強い揺れや弱くても長い揺れを感じた場合の即時避難と、解除まで避難を続ける要点を自前の言葉で案内。",
+          "excerpt": null
+        },
+        {
+          "id": "jma-earthquake",
+          "title": "気象庁 地震情報",
+          "publisher": "気象庁",
+          "url": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "地震・津波情報の公式発表へのリンク。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-bousai-portal",
+          "title": "内閣府 防災情報のページ",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "公式ポータルへの参照。本文は転載せず自前の要約で書く。",
+          "excerpt": null
+        }
+      ]
+    },
+    {
+      "id": "blackout-fire-safety",
+      "title": "停電時の火気と一酸化炭素",
+      "summary": "ろうそく、発電機、燃焼系暖房の注意点。",
+      "path": "emergency/blackout-fire-safety.md",
+      "category": "electricity",
+      "priority": "critical",
+      "situations": [
+        "blackout",
+        "cold"
+      ],
+      "periods": [
+        "immediate",
+        "day1"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-10-27",
+      "reviewedBy": "14日ノート編集レビュー（Codexによる公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "fdma-portal",
+          "title": "消防庁",
+          "publisher": "総務省消防庁",
+          "url": "https://www.fdma.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "消防・救急・防火に関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "meti-enecho",
+          "title": "資源エネルギー庁",
+          "publisher": "経済産業省 資源エネルギー庁",
+          "url": "https://www.enecho.meti.go.jp/",
+          "accessedAt": "2026-07-20",
+          "usage": "linkOnly",
+          "rightsNote": "電力・エネルギーに関する公的情報への参照。",
+          "excerpt": null
+        },
+        {
+          "id": "fdma-fire-appliance-safety",
+          "title": "火気器具等の取扱いについて",
+          "publisher": "総務省消防庁 消防大学校 消防研究センター",
+          "url": "https://nrifd.fdma.go.jp/news/caution/heat_generator/index.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "燃焼器具使用時の換気と一酸化炭素中毒防止の要点を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "caa-blackout-product-safety",
+          "title": "停電時の発電機によるCO中毒や、復旧後の通電火災に注意！",
+          "publisher": "消費者庁",
+          "url": "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_070/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "発電機の屋内使用禁止と屋外設置時の注意を参照し、自前の文章で要約。原文・図表は転載しない。"
+        },
+        {
+          "id": "jrc-gas-poisoning",
+          "title": "中毒（ガス中毒の手当）",
+          "publisher": "日本赤十字社",
+          "url": "https://www.jrc.or.jp/study/safety/poison/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "ガス中毒が疑われるときの119番通報と診療、新鮮な空気の確保を参照し、自前の文章で要約。原文・画像は転載しない。"
+        }
+      ]
+    },
+    {
+      "id": "shelter-day7-to-day14",
+      "title": "1〜2週目の生活を立て直す",
+      "summary": "短期想定から少し長い混乱へ移るときの資源と情報の見直し。",
+      "path": "emergency/shelter-day7-to-day14.md",
+      "category": "preparedness",
+      "priority": "normal",
+      "situations": [
+        "shelter",
+        "preparedness"
+      ],
+      "periods": [
+        "day7",
+        "day14"
+      ],
+      "region": "jp",
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-07-20",
+      "reviewedBy": "14日ノート編集レビュー（公的一次情報照合・専門資格監修なし）",
+      "sources": [
+        {
+          "id": "gov-prep",
+          "title": "防災特集 ACTION01 災害に事前に備える",
+          "publisher": "政府広報オンライン",
+          "url": "https://www.gov-online.go.jp/tokusyu/bousai/preparation.html",
+          "accessedAt": "2026-07-20",
+          "usage": "paraphrase",
+          "rightsNote": "家庭備蓄・生活インフラ代替の案内を自前で要約。",
+          "excerpt": null
+        },
+        {
+          "id": "maff-foodstock",
+          "title": "農林水産省 災害時に備えた食品ストックガイド",
+          "publisher": "農林水産省",
+          "url": "https://www.maff.go.jp/j/zyukyu/foodstock/",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "食品備蓄の考え方を自前で要約。レシピや長い原文は転載しない。",
+          "excerpt": null
+        },
+        {
+          "id": "cao-check",
+          "title": "自然災害への備えは万全ですか？チェックしてみよう！",
+          "publisher": "内閣府",
+          "url": "https://www.bousai.go.jp/kyoiku/hokenkyousai/check.html",
+          "accessedAt": "2026-10-27",
+          "usage": "paraphrase",
+          "rightsNote": "備蓄・持ち出しの公的な考え方を自前の表現で要約。原文は転載しない。",
+          "excerpt": null
+        }
+      ]
+    }
+  ]
+}
